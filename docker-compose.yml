@@ -1,0 +1,10 @@
+services:
+  copilot:
+    build: .
+    image: samvaad-analytics-copilot:dev
+    env_file: .env
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./var:/app/var
+    restart: unless-stopped
